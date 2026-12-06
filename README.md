@@ -1,16 +1,37 @@
-## Hi there 👋
+# Hi, I'm Lyla
 
-<!--
-**LylaVillanueva/LylaVillanueva** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Aspiring **network engineer** and IT student at the Technological University of the Philippines – Manila (DOST scholar, graduating 2027).
 
-Here are some ideas to get you started:
+I'm looking for a **network engineering internship starting January 2027**.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## What I'm working on
+
+- Studying for the **Cisco CCNA 200-301** with Jeremy's IT Lab, with hands-on labs in Cisco Packet Tracer
+- Building a small office network project: VLANs, router-on-a-stick, STP and SSH-only management (on this profile in December 2026)
+- Logging my practice labs in [network-labs](https://github.com/LylaVillanueva/network-labs)
+
+## Certifications and training
+
+- **Computer System Servicing NC II**, TESDA (2026)
+- **Cisco Networking Academy** (2026): Networking Basics, Networking Devices and Initial Configuration, Getting Started with Cisco Packet Tracer, Exploring Networking with Cisco Packet Tracer
+- **Help Desk Technician**, Service Desk Simulator: 100+ simulated support tickets resolved (2026)
+
+## Skills
+
+| Area | Skills |
+|---|---|
+| Networking | TCP/IP and the OSI model, IPv4 subnetting and VLSM, VLANs and trunking, inter-VLAN routing, STP, static routing, Cisco IOS basics |
+| Systems | PC assembly and troubleshooting, OS and software installation, basic server setup, virtual machines |
+| Tools | Cisco Packet Tracer, Wireshark, Visual Studio Code |
+| Programming | Python fundamentals |
+
+## Projects
+
+| Project | What it is |
+|---|---|
+| [network-labs](https://github.com/LylaVillanueva/network-labs) | My CCNA practice labs: topology, configs and notes for each one |
+| [ResQR](https://github.com/LylaVillanueva/ResQR) | Senior Citizen & PWD Resident Tracking System |
+
+## Contact
+
+Email: lylajanevillanueva@gmail.com
