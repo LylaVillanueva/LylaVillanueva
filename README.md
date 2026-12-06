@@ -6,7 +6,7 @@ I'm looking for a **network engineering internship starting January 2027**.
 
 ## What I'm working on
 
-- Studying for the **Cisco CCNA 200-301** with Jeremy's IT Lab, with hands-on labs in Cisco Packet Tracer
+- Preparing for the new **Cisco CCNA 200-301 v2.0** with Jeremy's IT Lab, with hands-on labs in Cisco Packet Tracer
 - Building a small office network project: VLANs, router-on-a-stick, STP and SSH-only management (on this profile in December 2026)
 - Logging my practice labs in [network-labs](https://github.com/LylaVillanueva/network-labs)
 
